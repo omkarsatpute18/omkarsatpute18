@@ -34,7 +34,7 @@
         </ul>
       </div>
       <div class="hero-photo">
-        <!-- If assets/profile.jpg is missing, this tries other common names, then shows an "OS" placeholder. -->
+        <!-- Profile image fallback -->
         <img src="assets/profile.jpg" alt="Portrait of Omkar Satpute" width="320" height="320"
              onerror="var n=['assets/profile.jpeg','assets/profile.png','assets/profile.JPG','assets/profile.webp'],i=+this.dataset.i||0;if(i<n.length){this.dataset.i=i+1;this.src=n[i];}else{this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 320 320%27%3E%3Crect width=%27320%27 height=%27320%27 fill=%27%23f3f4f6%27/%3E%3Ctext x=%2750%25%27 y=%2754%25%27 font-family=%27Arial,sans-serif%27 font-size=%2796%27 font-weight=%27700%27 fill=%27%23111827%27 text-anchor=%27middle%27 dominant-baseline=%27middle%27%3EOS%3C/text%3E%3C/svg%3E';}">
       </div>
@@ -45,8 +45,11 @@
   <section id="about" class="section">
     <div class="container narrow">
       <h2>About</h2>
+
       <p>I am a third-year Electronics and Telecommunication Engineering student with a strong interest in data science, machine learning and data analytics. I work mainly with Python and SQL, and I enjoy turning raw data into something people can act on.</p>
-      <p>I like building complete workflows: cleaning and preprocessing data, exploring it, engineering features, building and evaluating models, and then deploying the result as a Streamlit web app. My projects range from a pension eligibility predictor to a SQL-based fraud detection system and a Power BI sales dashboard.</p>
+
+      <p>I like building complete workflows: collecting and preprocessing data, exploring it, engineering features, building and evaluating models, integrating LLMs and deploying interactive applications. My recent projects focus on stock sentiment analysis, adaptive RAG, intelligent document processing, social media analytics and agricultural market linkage.</p>
+
       <p>I am focused on building practical, data-driven applications that solve real problems, and I keep learning through hands-on projects and hackathons.</p>
     </div>
   </section>
@@ -55,6 +58,7 @@
   <section id="skills" class="section">
     <div class="container">
       <h2>Skills</h2>
+
       <div class="filters" role="group" aria-label="Filter skills by category">
         <button class="filter active" data-filter="all">All Skills</button>
         <button class="filter" data-filter="ds">Data Science</button>
@@ -64,9 +68,9 @@
         <button class="filter" data-filter="viz">Visualization</button>
         <button class="filter" data-filter="tools">Tools</button>
       </div>
-      <!-- To add a skill: copy one <li>, change the name, icon and data-cat (space-separated).
-           Categories: ds ml python sql viz tools soft (soft shows only under All Skills). -->
+
       <ul class="skill-list" id="skillList">
+
         <li class="skill" data-cat="python ds"><i class="fa-brands fa-python"></i>Python</li>
         <li class="skill" data-cat="sql ds"><i class="fa-solid fa-database"></i>SQL</li>
         <li class="skill" data-cat="sql"><i class="fa-solid fa-server"></i>MySQL</li>
@@ -99,7 +103,9 @@
         <li class="skill" data-cat="soft"><i class="fa-solid fa-flag"></i>Leadership</li>
         <li class="skill" data-cat="soft"><i class="fa-solid fa-lightbulb"></i>Problem Solving</li>
         <li class="skill" data-cat="soft"><i class="fa-solid fa-people-group"></i>Teamwork</li>
+
       </ul>
+
       <p class="count" id="skillCount" aria-live="polite"></p>
     </div>
   </section>
@@ -109,48 +115,219 @@
     <div class="container">
       <h2>Research &amp; Projects</h2>
       <p class="sub">Featured projects and practical work</p>
+
       <div class="grid-3">
+
+        <!-- PROJECT 01: STOCK SENTIMENT ANALYSIS -->
 
         <article class="card">
           <span class="num">01</span>
-          <img class="shot" src="assets/projects/shopya.png" alt="Shopya Sales Performance Dashboard screenshot" loading="lazy" onerror="this.remove()">
-          <h3>Shopya Sales Performance Dashboard</h3>
-          <p>Interactive Power BI dashboard analyzing products, categories, cities, pricing and revenue trends. KPIs were built with DAX and the data was transformed with Power Query.</p>
+
+          <img class="shot"
+               src="assets/projects/stock-sentiment.png"
+               alt="Stock sentiment analysis dashboard screenshot"
+               loading="lazy"
+               onerror="this.remove()">
+
+          <h3>Stock Sentiment Analysis and Price Direction Prediction</h3>
+
+          <p>End-to-end machine learning research project examining historical stock prices and multilingual sentiment from Naver Finance and LIHKG. Compared three classifiers with two baselines using walk-forward validation for next-session price direction. Built a Streamlit dashboard and integrated Gemini to explain model results. Designed for exploratory research, not investment advice.</p>
+
           <ul class="metrics">
-            <li><strong>6M</strong>Revenue</li>
-            <li><strong>946</strong>Orders</li>
-            <li><strong>2K</strong>Units sold</li>
-            <li><strong>6.19K</strong>Avg. order value</li>
+            <li><strong>2,674</strong>Daily price records</li>
+            <li><strong>6</strong>Stocks</li>
+            <li><strong>3</strong>Classifiers</li>
+            <li><strong>2</strong>Baselines</li>
           </ul>
-          <ul class="tags"><li>Power BI</li><li>DAX</li><li>Power Query</li><li>Data Visualization</li></ul>
-          <div class="links"><a class="btn" href="https://github.com/omkarsatpute18/Shopya-Ecommerece-Data-Analysis" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> GitHub</a></div>
+
+          <ul class="tags">
+            <li>Python</li>
+            <li>Pandas</li>
+            <li>Scikit-learn</li>
+            <li>NLP</li>
+            <li>Streamlit</li>
+            <li>Gemini API</li>
+          </ul>
+
+          <div class="links">
+            <a class="btn"
+               href="https://github.com/omkarsatpute18/AI_Sentiment_Price_Prediction_Agent"
+               target="_blank"
+               rel="noopener">
+              <i class="fa-brands fa-github"></i> GitHub
+            </a>
+          </div>
         </article>
+
+        <!-- PROJECT 02: DOCRECON AI -->
 
         <article class="card">
           <span class="num">02</span>
-          <img class="shot" src="assets/projects/sgnpy.png" alt="Pension eligibility checker screenshot" loading="lazy" onerror="this.remove()">
-          <h3>Sanjay Gandhi Pension Scheme Eligibility Checker</h3>
-          <p>Machine learning model that predicts pension eligibility from demographic and socio-economic information. I handled missing values, categorical encoding and feature engineering, then trained several classifiers and picked the best one by accuracy and performance metrics. It is deployed as a Streamlit app for real-time predictions.</p>
-          <ul class="tags"><li>Python</li><li>Pandas</li><li>Scikit-learn</li><li>Streamlit</li><li>Classification</li></ul>
-          <div class="links"><a class="btn" href="https://sanjay-gandhi-pension-eligibility-c.vercel.app/" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a></div>
+
+          <img class="shot"
+               src="assets/projects/docrecon.png"
+               alt="DocRecon AI document review screenshot"
+               loading="lazy"
+               onerror="this.remove()">
+
+          <h3>DocRecon AI — Invoice and Purchase Order Reconciliation</h3>
+
+          <p>Intelligent document processing system that extracts structured fields and line items from scanned invoices and purchase orders. Uses adaptive OCR preprocessing, reconciles quantities, prices and taxes, and links discrepancies to page-level evidence for manual review.</p>
+
+          <ul class="metrics">
+            <li><strong>80</strong>Synthetic documents</li>
+            <li><strong>91%</strong>Field accuracy</li>
+            <li><strong>93.33%</strong>Line-item F1</li>
+            <li><strong>20</strong>Held-out synthetic docs</li>
+          </ul>
+
+          <p>Evaluation metrics are from the held-out synthetic documents across the generated templates, not real-world enterprise documents.</p>
+
+          <ul class="tags">
+            <li>Python</li>
+            <li>Tesseract OCR</li>
+            <li>OpenCV</li>
+            <li>FastAPI</li>
+            <li>SQLite</li>
+          </ul>
+
+          <div class="links">
+            <a class="btn"
+               href="https://github.com/omkarsatpute18/docrecon-ai"
+               target="_blank"
+               rel="noopener">
+              <i class="fa-brands fa-github"></i> GitHub
+            </a>
+          </div>
         </article>
+
+        <!-- PROJECT 03: RELAY -->
 
         <article class="card">
           <span class="num">03</span>
-          <img class="shot" src="assets/projects/redflag.png" alt="RedFlag fraud detection screenshot" loading="lazy" onerror="this.remove()">
-          <h3>RedFlag: Transaction Fraud Detection System</h3>
-          <p>SQL-based system that detects 12 distinct fraudulent transaction patterns using CTEs and window functions such as LAG and ROW_NUMBER. Patterns include velocity fraud, card testing, structuring, mule accounts, merchant collusion, geographic impossibility, dormant-then-active behavior and odd-hour activity.</p>
-          <ul class="tags"><li>SQL</li><li>MySQL</li><li>CTEs</li><li>Window Functions</li><li>Fraud Detection</li></ul>
-          <div class="links"><a class="btn" href="https://github.com/omkarsatpute18/REDFLAG-The-Fraud-File" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> GitHub</a></div>
+
+          <img class="shot"
+               src="assets/projects/relay.png"
+               alt="Relay research assistant screenshot"
+               loading="lazy"
+               onerror="this.remove()">
+
+          <h3>Relay — Adaptive RAG Research Assistant</h3>
+
+          <p>Evidence-grounded research assistant that answers questions about research papers using adaptive BM25 retrieval and an LLM through the Groq API. Validates page citations and refuses to answer when evidence is insufficient. Across 12 supported evaluation queries, adaptive retrieval selected 46 passages versus 96 with fixed top-8 retrieval.</p>
+
+          <ul class="metrics">
+            <li><strong>266</strong>Indexed passages</li>
+            <li><strong>3</strong>Research papers</li>
+            <li><strong>12</strong>Supported queries</li>
+            <li><strong>52.1%</strong>Fewer retrieved passages</li>
+          </ul>
+
+          <p>The reduction measures retrieval volume, not an improvement in answer accuracy.</p>
+
+          <ul class="tags">
+            <li>Python</li>
+            <li>BM25</li>
+            <li>PyMuPDF</li>
+            <li>Groq API</li>
+            <li>RAG</li>
+          </ul>
+
+          <div class="links">
+            <a class="btn"
+               href="https://github.com/omkarsatpute18/Relay"
+               target="_blank"
+               rel="noopener">
+              <i class="fa-brands fa-github"></i> GitHub
+            </a>
+          </div>
         </article>
+
+        <!-- PROJECT 04: SOCIAL ENGAGEMENT INITIATIVE -->
 
         <article class="card">
           <span class="num">04</span>
-          <img class="shot" src="assets/projects/shetimitra.png" alt="ShetiMitra app screenshot" loading="lazy" onerror="this.remove()">
-          <h3>ShetiMitra</h3>
-          <p>AgriTech market-linkage platform where farmers can discover market prices, list their produce and connect directly with buyers. It is designed to reduce dependence on intermediaries and improve price transparency.</p>
-          <ul class="tags"><li>AgriTech</li><li>Web App</li><li>Market Linkage</li></ul>
-          <div class="links"><a class="btn" href="https://shetimitra-sfqc.vercel.app/" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live App</a></div>
+
+          <img class="shot"
+               src="assets/projects/social-engagement.png"
+               alt="Social engagement analytics dashboard screenshot"
+               loading="lazy"
+               onerror="this.remove()">
+
+          <h3>The Data-Driven Social Engagement Initiative</h3>
+
+          <p>End-to-end data science project analyzing YouTube audience engagement with NLP, exploratory analysis and Spearman correlation. Compared logistic regression and random forest models for viral-content classification while avoiding target leakage. Built a recommendation engine, designed a MySQL database and deployed a Flask dashboard on Vercel.</p>
+
+          <ul class="metrics">
+            <li><strong>196</strong>YouTube videos</li>
+            <li><strong>14,169</strong>Processed comments</li>
+            <li><strong>19</strong>Validated datasets</li>
+          </ul>
+
+          <p>Model results are exploratory due to the small viral class. A/B testing work is an experiment design, not completed experimental validation.</p>
+
+          <ul class="tags">
+            <li>Python</li>
+            <li>Machine Learning</li>
+            <li>NLP</li>
+            <li>MySQL</li>
+            <li>Flask</li>
+            <li>Vercel</li>
+          </ul>
+
+          <div class="links">
+            <a class="btn"
+               href="https://github.com/omkarsatpute18/The-Data-Driven-Social-Engagement-Initiative"
+               target="_blank"
+               rel="noopener">
+              <i class="fa-brands fa-github"></i> GitHub
+            </a>
+
+            <a class="btn"
+               href="https://the-data-driven-social-engagement-i-nine.vercel.app/"
+               target="_blank"
+               rel="noopener">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Dashboard
+            </a>
+          </div>
+        </article>
+
+        <!-- PROJECT 05: SHETIMITRA -->
+
+        <article class="card">
+          <span class="num">05</span>
+
+          <img class="shot"
+               src="assets/projects/shetimitra.png"
+               alt="ShetiMitra app screenshot"
+               loading="lazy"
+               onerror="this.remove()">
+
+          <h3>ShetiMitra — AgriTech Market-Linkage Platform</h3>
+
+          <p>Collaboratively developed marketplace prototype where farmers can list agricultural produce, discover crop prices and connect directly with buyers. Provides access to buyer requirements so farmers can assess market demand and compare offers with prevailing prices.</p>
+
+          <ul class="tags">
+            <li>AgriTech</li>
+            <li>Web App</li>
+            <li>Market Linkage</li>
+          </ul>
+
+          <div class="links">
+            <a class="btn"
+               href="https://github.com/omkarsatpute18/Shetimitra"
+               target="_blank"
+               rel="noopener">
+              <i class="fa-brands fa-github"></i> GitHub
+            </a>
+
+            <a class="btn"
+               href="https://shetimitra-sfqc.vercel.app/"
+               target="_blank"
+               rel="noopener">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Prototype
+            </a>
+          </div>
         </article>
 
       </div>
@@ -161,13 +338,17 @@
   <section id="education" class="section">
     <div class="container narrow">
       <h2>Education</h2>
+
       <article class="card edu">
+
         <div class="edu-head">
           <h3>B.E. in Electronics and Telecommunication Engineering</h3>
           <span class="status">Third Year</span>
         </div>
+
         <p class="inst">Pune Vidhyarthi Griha’s College of Engineering</p>
         <p>2024–2028 &nbsp;|&nbsp; GPA: 8.5</p>
+
       </article>
     </div>
   </section>
@@ -175,49 +356,74 @@
   <!-- ========== RESUME + JOURNEY ========== -->
   <section id="resume" class="section">
     <div class="container two-col">
+
       <div>
         <h2>Resume</h2>
+
         <article class="card">
-          <div class="doc"><i class="fa-regular fa-file-pdf"></i><div><h3>Omkar Satpute</h3><p class="mini">Data Scientist | Resume (PDF)</p></div></div>
-          <p>Third-year Electronics and Telecommunication Engineering student focused on data science, machine learning and analytics. Experience building end-to-end ML workflows, SQL analysis and Power BI dashboards, with projects deployed as web apps.</p>
+
+          <div class="doc">
+            <i class="fa-regular fa-file-pdf"></i>
+            <div>
+              <h3>Omkar Satpute</h3>
+              <p class="mini">Data Scientist | Resume (PDF)</p>
+            </div>
+          </div>
+
+          <p>Third-year Electronics and Telecommunication Engineering student focused on data science, machine learning and analytics. Experience building end-to-end ML workflows, NLP applications, retrieval-augmented generation, OCR pipelines and data analytics dashboards.</p>
+
           <p>Get a detailed overview of my skills, projects, education, and learning journey.</p>
-          <a class="btn primary" href="assets/Omkar_Satpute_Resume_.pdf" download><i class="fa-solid fa-download"></i> Download Resume</a>
+
+          <a class="btn primary"
+             href="assets/Omkar_Satpute_Resume_.pdf"
+             download>
+            <i class="fa-solid fa-download"></i> Download Resume
+          </a>
+
         </article>
       </div>
+
       <div id="journey">
         <h2>My Journey</h2>
-        <!-- To add an entry: copy one <li class="tl-item"> and edit year, title and text. -->
+
         <ol class="timeline">
+
           <li class="tl-item">
             <span class="year">2024</span>
             <h3>B.E. Started</h3>
             <p>Began B.E. in Electronics and Telecommunication Engineering at Pune Vidhyarthi Griha’s College of Engineering (2024–2028).</p>
           </li>
+
           <li class="tl-item">
             <span class="year">2024</span>
             <h3>Data Science Course</h3>
             <p>Completed the Ultimate Job Ready Data Science Course from CodeWithHarry.</p>
           </li>
+
           <li class="tl-item">
             <span class="year">2025–2026</span>
             <h3>Technical Skill Development</h3>
             <p>Developed skills in Python, SQL, data analytics, machine learning, data visualization, Power BI and Streamlit.</p>
           </li>
+
           <li class="tl-item">
             <span class="year">2026</span>
-            <h3>Machine Learning Projects</h3>
-            <p>Built the Sanjay Gandhi Pension Scheme Eligibility Checker, the RedFlag fraud detection system and the Shopya Sales Performance Dashboard.</p>
+            <h3>Applied AI and Data Science Projects</h3>
+            <p>Built the stock sentiment analysis project, DocRecon AI, Relay and the Data-Driven Social Engagement Initiative, exploring machine learning, document intelligence, RAG and applied NLP.</p>
           </li>
+
           <li class="tl-item">
             <span class="year">2026</span>
             <h3>Smart India Hackathon</h3>
             <p>Joined as a Machine Learning / Data Analytics team member and worked on agricultural mandi price prediction from historical crop market data, covering preprocessing, EDA, feature engineering, model building, evaluation and price trend analysis.</p>
           </li>
+
           <li class="tl-item">
             <span class="year">2026</span>
             <h3>AgriTech / ShetiMitra</h3>
-            <p>Developed the ShetiMitra AgriTech platform to link farmers directly with buyers.</p>
+            <p>Co-developed the ShetiMitra AgriTech platform to link farmers directly with buyers.</p>
           </li>
+
         </ol>
       </div>
     </div>
@@ -226,20 +432,61 @@
   <!-- ========== CONTACT ========== -->
   <section id="contact" class="section">
     <div class="container">
+
       <h2>Get In Touch</h2>
+
       <p class="sub">I'm open to discussing projects, collaborations, internships, and opportunities in Data Science and Machine Learning.</p>
+
       <div class="grid-2">
-        <a class="card contact" href="mailto:omkarsatpute2006@gmail.com"><i class="fa-solid fa-envelope"></i><div><h3>Email</h3><p>omkarsatpute2006@gmail.com</p></div></a>
-        <a class="card contact" href="https://github.com/omkarsatpute18" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i><div><h3>GitHub</h3><p>github.com/omkarsatpute18</p></div></a>
-        <a class="card contact" href="https://www.linkedin.com/in/omkar-satpute-221356349/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in"></i><div><h3>LinkedIn</h3><p>linkedin.com/in/omkar-satpute-221356349</p></div></a>
-        <div class="card contact"><i class="fa-solid fa-location-dot"></i><div><h3>Location</h3><p>Pune, Maharashtra, India</p></div></div>
+
+        <a class="card contact" href="mailto:omkarsatpute2006@gmail.com">
+          <i class="fa-solid fa-envelope"></i>
+          <div>
+            <h3>Email</h3>
+            <p>omkarsatpute2006@gmail.com</p>
+          </div>
+        </a>
+
+        <a class="card contact"
+           href="https://github.com/omkarsatpute18"
+           target="_blank"
+           rel="noopener">
+          <i class="fa-brands fa-github"></i>
+          <div>
+            <h3>GitHub</h3>
+            <p>github.com/omkarsatpute18</p>
+          </div>
+        </a>
+
+        <a class="card contact"
+           href="https://www.linkedin.com/in/omkar-satpute-221356349/"
+           target="_blank"
+           rel="noopener">
+          <i class="fa-brands fa-linkedin-in"></i>
+          <div>
+            <h3>LinkedIn</h3>
+            <p>linkedin.com/in/omkar-satpute-221356349</p>
+          </div>
+        </a>
+
+        <div class="card contact">
+          <i class="fa-solid fa-location-dot"></i>
+          <div>
+            <h3>Location</h3>
+            <p>Pune, Maharashtra, India</p>
+          </div>
+        </div>
+
       </div>
     </div>
   </section>
+
 </main>
 
 <!-- ========== FOOTER ========== -->
-<footer class="footer"><p>Designed &amp; Built by Omkar Satpute © 2026</p></footer>
+<footer class="footer">
+  <p>Designed &amp; Built by Omkar Satpute © 2026</p>
+</footer>
 
 <!-- ========== MENU SHEET ========== -->
 <div class="sheet" id="sheet" hidden>
@@ -251,15 +498,48 @@
 
 <!-- ========== BOTTOM NAV ========== -->
 <nav class="bottom-nav" aria-label="Main navigation">
-  <a href="#home" class="nav-item active" data-target="home"><i class="fa-solid fa-house"></i><span>Home</span></a>
-  <a href="#about" class="nav-item" data-target="about"><i class="fa-regular fa-file-lines"></i><span>About</span></a>
-  <a href="#skills" class="nav-item" data-target="skills"><i class="fa-solid fa-code"></i><span>Skills</span></a>
-  <a href="#projects" class="nav-item" data-target="projects"><i class="fa-solid fa-folder-open"></i><span>Projects</span></a>
-  <a href="#education" class="nav-item" data-target="education"><i class="fa-solid fa-graduation-cap"></i><span>Education</span></a>
-  <a href="#contact" class="nav-item" data-target="contact"><i class="fa-regular fa-envelope"></i><span>Contact</span></a>
-  <button class="nav-item" id="menuBtn" aria-expanded="false" aria-controls="sheet"><i class="fa-solid fa-bars"></i><span>Menu</span></button>
+
+  <a href="#home" class="nav-item active" data-target="home">
+    <i class="fa-solid fa-house"></i>
+    <span>Home</span>
+  </a>
+
+  <a href="#about" class="nav-item" data-target="about">
+    <i class="fa-regular fa-file-lines"></i>
+    <span>About</span>
+  </a>
+
+  <a href="#skills" class="nav-item" data-target="skills">
+    <i class="fa-solid fa-code"></i>
+    <span>Skills</span>
+  </a>
+
+  <a href="#projects" class="nav-item" data-target="projects">
+    <i class="fa-solid fa-folder-open"></i>
+    <span>Projects</span>
+  </a>
+
+  <a href="#education" class="nav-item" data-target="education">
+    <i class="fa-solid fa-graduation-cap"></i>
+    <span>Education</span>
+  </a>
+
+  <a href="#contact" class="nav-item" data-target="contact">
+    <i class="fa-regular fa-envelope"></i>
+    <span>Contact</span>
+  </a>
+
+  <button class="nav-item"
+          id="menuBtn"
+          aria-expanded="false"
+          aria-controls="sheet">
+    <i class="fa-solid fa-bars"></i>
+    <span>Menu</span>
+  </button>
+
 </nav>
 
 <script src="script.js"></script>
+
 </body>
 </html>
