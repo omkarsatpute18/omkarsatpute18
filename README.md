@@ -1,304 +1,231 @@
 # Hi, I'm Omkar Satpute 👋
 
-### Data Scientist | Machine Learning | Data Analytics
+### AI Engineering | Data Science | Machine Learning | Data Analytics
 
-I'm a third-year **Electronics and Telecommunication Engineering** student at
-**Pune Vidhyarthi Griha's College of Engineering**, with a strong interest in
-**Data Science, Machine Learning, and Data Analytics**.
+I'm a third-year Electronics and Telecommunication Engineering student at **Pune Vidyarthi Griha's College of Engineering and Technology (PVGCOET)**, Pune, with a strong interest in building practical AI systems and data-driven applications.
 
-I enjoy working with data end-to-end — from **data preprocessing and exploratory
-data analysis to feature engineering, model building, evaluation, and deployment**.
+I enjoy working across the complete development lifecycle — from data collection, preprocessing and exploratory analysis to machine learning, LLM integration, system design, evaluation and deployment.
 
-I'm particularly interested in building practical, data-driven solutions that
-turn raw data into meaningful insights and user-facing applications.
+My recent projects focus on applied machine learning, NLP, retrieval-augmented generation (RAG), intelligent document processing and data analytics. I am especially interested in building systems that are reliable, explainable and useful in real-world workflows.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omkar-satpute-221356349/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/omkarsatpute18)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:omkarsatpute2006@gmail.com)
 
 ---
 
 ## 🚀 About Me
 
-- 🎓 B.E. in Electronics & Telecommunication Engineering — **GPA: 8.5**
-- 📍 Based in **Pune, Maharashtra, India**
-- 🧠 Interested in **Data Science, Machine Learning & Data Analytics**
-- 🐍 Working primarily with **Python & SQL**
-- 📊 Experienced with **EDA, Data Visualization, Power BI & Business Analytics**
-- 🤖 Building and evaluating **Machine Learning models**
-- 🌐 Deploying ML applications using **Streamlit**
-- 🗄️ Working with **MySQL** and SQL-based analytics
-- 🏆 Machine Learning / Data Analytics Team Member at **Smart India Hackathon**
-- 🏏 District-level cricket player with experience in teamwork, leadership and discipline
+- 🎓 B.E. Electronics and Telecommunication Engineering (2024–2028) | GPA: **8.5**
+- 📍 Pune, Maharashtra, India
+- 🤖 Exploring AI agents, multimodal RAG, LLM applications and intelligent automation
+- 📊 Working with data science, machine learning, NLP and business analytics
+- 🛠️ Building end-to-end applications with APIs, databases, interactive interfaces and automated tests
+- 🏆 Smart India Hackathon — Machine Learning / Data Analytics team member
+- 🏏 District-level cricket player
+- 💼 Interested in internship opportunities in AI Engineering, Data Science and Machine Learning
 
 ---
 
 ## 🛠️ Technical Skills
 
-### Programming
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=sqlite&logoColor=white)
+### Programming & Databases
 
-### Data Science & Machine Learning
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+
+### AI, Machine Learning & NLP
+
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
+
+**Areas of interest and practice:** LLM applications, RAG, multimodal AI, AI agents, OCR, vision-language models, hybrid retrieval, NLP, speech-to-text, text-to-speech, model evaluation and human-in-the-loop workflows.
+
+### Backend, Frontend & Deployment
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ### Data Visualization & Analytics
+
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-
-### Databases & Tools
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-
-### Core Competencies
-
-- Data Preprocessing
-- Feature Engineering
-- Exploratory Data Analysis
-- Data Visualization
-- Machine Learning
-- Model Evaluation
-- SQL Analytics
-- Business Intelligence
-- Web Application Deployment
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
 
 ---
 
-# 📌 Featured Projects
+## 📌 Featured Projects
 
-## 🛒 Shopya — E-Commerce Sales Performance Dashboard
+### 📈 Stock Sentiment Analysis and Price Direction Prediction
 
-**Power BI | DAX | Power Query | Data Analytics**
+**Python | Pandas | Scikit-learn | NLP | Streamlit | Gemini API**
 
-An interactive sales analytics dashboard designed to analyze business
-performance across products, categories, cities and pricing.
+An end-to-end machine learning research project exploring the relationship between historical stock prices, multilingual social media sentiment and next-session price direction.
 
-### Key Results
+- Built a Streamlit dashboard to explore **2,674 daily price records across six stocks**.
+- Analyzed multilingual financial discussion posts from Naver Finance and LIHKG.
+- Integrated price-based features and sentiment data for directional classification.
+- Used walk-forward validation to compare three classifiers against two baselines, preserving chronological order during evaluation.
+- Integrated Gemini to explain model results through an interactive dashboard.
 
-- 💰 **6M Revenue**
-- 📦 **946 Orders**
-- 🛍️ **2K Units Sold**
-- 💵 **6.19K Average Order Value**
-- 📊 Built business KPIs using **DAX and Power Query**
-- 🔎 Analyzed product, category, city and pricing performance
-- 📈 Created interactive visuals to identify revenue trends and top performers
+Designed as an exploratory machine learning project, not as a trading or investment advisory system.
 
-🔗 **[View Repository](https://github.com/omkarsatpute18/Shopya-Ecommerece-Data-Analysis)**
+[Source Code](https://github.com/omkarsatpute18/AI_Sentiment_Price_Prediction_Agent)
 
 ---
 
-## 🏛️ Sanjay Gandhi Pension Scheme Eligibility Checker
+### 📄 DocRecon AI — Invoice and Purchase Order Reconciliation
 
-**Python | Pandas | Scikit-learn | Streamlit | Machine Learning**
+**Python | Tesseract OCR | OpenCV | FastAPI | SQLite**
 
-A machine learning application designed to predict pension eligibility based
-on applicant demographic and socio-economic information.
+An intelligent document processing system designed to extract information from scanned invoices and purchase orders, reconcile line items and identify discrepancies for manual review.
 
-### What I Built
+- Developed an OCR pipeline that extracts structured document fields and line items.
+- Matches invoice line items against purchase orders and flags discrepancies in quantities, prices and taxes.
+- Links detected discrepancies to scanned page evidence for manual review.
+- Generated **80 synthetic invoices and purchase orders across three document templates**.
+- Achieved **91% field accuracy** and a **93.33% F1 score for line-item extraction** on 20 held-out synthetic documents.
+- Includes adaptive document preprocessing, financial consistency checks and automated tests.
 
-- Performed data preprocessing and missing-value handling
-- Encoded categorical variables
-- Applied feature engineering using Pandas and Scikit-learn
-- Trained and evaluated multiple classification algorithms
-- Selected a model based on accuracy and performance metrics
-- Built an interactive Streamlit application
-- Deployed the application for real-time eligibility prediction
+The evaluation results are based on a synthetic dataset rather than real-world enterprise documents.
 
-🔗 **[Live Application](https://sanjay-gandhi-pension-eligibility-c.vercel.app/)**
+[Source Code](https://github.com/omkarsatpute18/docrecon-ai)
 
 ---
 
-## 🚨 RedFlag — Transaction Fraud Detection System
+### 🔍 Relay — Adaptive RAG Research Assistant
 
-**SQL | MySQL | CTEs | Window Functions**
+**Python | BM25 | PyMuPDF | Groq API | Retrieval-Augmented Generation**
 
-A rule-based fraud detection system designed to identify suspicious
-transaction patterns using advanced SQL analysis.
+An evidence-grounded research assistant designed to answer questions about research papers using adaptive retrieval and validated page citations.
 
-### Detection Patterns
+- Indexed **266 passages from three research papers** for searchable evidence retrieval.
+- Implemented adaptive BM25 retrieval to select relevant supporting passages.
+- Integrated an LLM through the Groq API to generate evidence-grounded answers.
+- Validates source references and page citations and supports refusal when evidence is insufficient.
+- For 12 supported evaluation queries, adaptive retrieval selected **46 passages**, compared with 96 for the fixed top-8 retrieval baseline.
+- Achieved a **52.1% reduction in retrieved passages** on those queries.
 
-The system identifies **12 distinct fraudulent transaction patterns**, including:
+The measured reduction concerns retrieval volume; it is not a claim of improved answer accuracy.
 
-- Velocity fraud
-- Card testing
-- Structuring
-- Mule account activity
-- Merchant collusion
-- Geographic impossibility
-- Dormant-then-active behavior
-- Odd-hour transactions
-
-### Technical Highlights
-
-- Used **CTEs**
-- Used `LAG()` and `ROW_NUMBER()` window functions
-- Analyzed transaction frequency and behavioral patterns
-- Compared transaction locations and timestamps
-- Investigated credit/debit ratios and merchant concentration
-
-🔗 **[View Repository](https://github.com/omkarsatpute18/REDFLAG-The-Fraud-File)**
+[Source Code](https://github.com/omkarsatpute18/Relay)
 
 ---
 
-## 🌾 ShetiMitra — AgriTech Market-Linkage Platform
+### 📊 The Data-Driven Social Engagement Initiative
 
-**AgriTech | Data-Driven Solution | Web Platform**
+**Python | Machine Learning | NLP | Statistics | MySQL | Flask | Vercel**
 
-A digital market-linkage platform designed to help farmers:
+An end-to-end data science project that analyzes social media engagement, audience responses and viral content patterns to support content strategy decisions.
 
-- Discover market prices
-- List agricultural produce
-- Connect directly with buyers
-- Improve price transparency
-- Reduce dependency on intermediaries
+- Analyzed **14,169 processed comments from 196 YouTube videos** using NLP to assess sentiment, relatability and problem awareness.
+- Trained logistic regression and random forest models to classify viral potential while avoiding target leakage.
+- Applied exploratory data analysis and Spearman correlation to explore engagement patterns.
+- Designed an A/B testing framework for evaluating content strategies.
+- Built a recommendation engine using historical performance, model predictions and preliminary trend signals.
+- Designed a MySQL database and deployed an interactive Flask dashboard on Vercel.
+- Validated all **19 datasets** through documented final validation checks.
 
-The project was developed as part of my work around agricultural technology
-and data-driven decision support.
+Model results are exploratory given the small viral class, and the A/B work is experiment design rather than validated experimental outcomes.
 
-🔗 **[Live Application](https://shetimitra-sfqc.vercel.app/)**
+[Source Code](https://github.com/omkarsatpute18/The-Data-Driven-Social-Engagement-Initiative) · [Live Dashboard](https://the-data-driven-social-engagement-i-nine.vercel.app/)
 
 ---
 
-# 🏆 Smart India Hackathon
+### 🌾 ShetiMitra — AgriTech Market-Linkage Platform
 
-### Machine Learning / Data Analytics Team Member
+**AgriTech | Web Applications | Data-Driven Solutions**
+
+A collaboratively developed marketplace prototype designed to improve agricultural market access and connect farmers directly with potential buyers.
+
+- Enables farmers to list agricultural produce and connect with buyers.
+- Provides access to crop prices and buyer requirements.
+- Helps farmers assess demand for their harvest and compare offers with prevailing market prices.
+- Aims to improve price transparency and support informed agricultural decisions.
+
+[Source Code](https://github.com/omkarsatpute18/Shetimitra) · [Live Prototype](https://shetimitra-sfqc.vercel.app/)
+
+---
+
+## 🏆 Hackathon Experience
+
+### Smart India Hackathon — Machine Learning / Data Analytics Team Member
 
 **2026**
 
-Participated in the **Smart India Hackathon**, working on a machine learning
-solution for **agricultural mandi price prediction** using historical crop
-market data.
+Collaborated on an ML-based solution for agricultural mandi price prediction using historical crop market data.
 
-### My Contributions
-
-- Data preprocessing
-- Exploratory Data Analysis
-- Feature engineering
-- Machine learning model development
-- Model evaluation
-- Agricultural price trend analysis
-- Contributing to a data-driven solution for farmer decision support
+- Data preprocessing and exploratory analysis
+- Feature engineering and model development
+- Model evaluation and agricultural price trend analysis
+- Team-based problem-solving for farmer decision support
 
 ---
 
-# 💼 Experience
+## 🎓 Education
 
-### Smart India Hackathon — Machine Learning / Data Analytics
-
-**2026**
-
-Worked as part of a team developing an ML-based solution for agricultural
-mandi price prediction.
-
-The project involved transforming historical crop market data into a
-machine learning solution capable of supporting agricultural decision-making.
+| Qualification | Institution | Year | Result |
+| --- | --- | --- | --- |
+| B.E. Electronics and Telecommunication Engineering | Pune Vidyarthi Griha's College of Engineering and Technology | 2024–2028 | 8.5 GPA |
+| Higher Secondary Certificate | Shreenivas Vidhyamandir, Basmat | 2022–2024 | 73% |
+| Secondary School Certificate | Bahirji Smarak Vidhalaya, Basmat | 2021–2022 | 89.80% |
 
 ---
 
-# 🎓 Education
+## 📜 Certifications
 
-### Pune Vidhyarthi Griha's College of Engineering
-
-**B.E. Electronics and Telecommunication Engineering**
-
-📅 2024 – 2028  
-📊 **GPA: 8.5**  
-📍 Pune, Maharashtra, India
+- Ultimate Job Ready Data Science Course — CodeWithHarry
+- Data Analytics Job Simulation — Deloitte (Forage)
 
 ---
 
-### Shreenivas Vidhyamandir
+## 🌱 Currently Exploring
 
-**Higher Secondary Certificate (HSC)**
-
-📅 2022 – 2024  
-📊 **73%**  
-📍 Basmat, Maharashtra, India
-
----
-
-### Bahirji Smarak Vidhalaya
-
-**Secondary School Certificate (SSC)**
-
-📅 2021 – 2022  
-📊 **89.80%**  
-📍 Basmat, Maharashtra, India
+- Agentic AI and multi-agent system design
+- Retrieval-augmented generation and multimodal document intelligence
+- LLM evaluation, grounded responses and reliable AI workflows
+- Applied machine learning, NLP and statistical analysis
+- API development, testing and reproducible deployment
 
 ---
 
-# 📜 Certifications
+## 🏏 Beyond Technology
 
-- **Ultimate Job Ready Data Science Course** — CodeWithHarry
-- **Data Analytics Job Simulation (Virtual Internship)** — Deloitte
-
----
-
-# 🏏 Beyond Tech
-
-Outside of technology, I play **cricket at the district level**.
-
-Cricket has helped me develop:
-
-- Teamwork
-- Leadership
-- Discipline
-- Decision-making
-- Consistency
-- Performance under pressure
-
-I believe these qualities also influence how I approach technical projects
-and collaborative problem-solving.
+I play cricket at the district level. The sport has taught me the importance of discipline, teamwork, leadership, consistency and performing under pressure — qualities that I bring to collaborative technical projects as well.
 
 ---
 
-# 📈 What I'm Currently Working On
+## 🎯 Career Goal
 
-- 🤖 Machine Learning
-- 📊 Data Analytics
-- 🧠 Data Science
-- 🗄️ SQL & Database Analytics
-- 📈 Power BI & Business Intelligence
-- 🚀 ML Application Deployment
-- 🔍 Building practical end-to-end data projects
+My goal is to grow as an AI engineering and data science professional who can combine machine learning, software engineering and analytical thinking to build practical, reliable and meaningful solutions.
 
 ---
 
-# 🎯 My Goal
+## 🤝 Let's Connect
 
-To grow as a **Data Scientist / Machine Learning professional** by working on
-real-world problems, building meaningful data-driven solutions, and continuously
-improving my technical and problem-solving skills.
-
----
-
-# 🤝 Let's Connect
-
-I'm always interested in connecting with people working in:
-
-**Data Science • Machine Learning • Data Analytics • AI • Business Intelligence**
-
-### 📫 Contact Me
-
-📧 **Email:** [omkarsatpute2006@gmail.com](mailto:omkarsatpute2006@gmail.com)
-
-💼 **LinkedIn:** [linkedin.com/in/omkar-satpute-221356349](https://www.linkedin.com/in/omkar-satpute-221356349/)
-
-🐙 **GitHub:** [github.com/omkarsatpute18](https://github.com/omkarsatpute18)
-
-📍 **Pune, Maharashtra, India**
+- **LinkedIn:** [Omkar Satpute](https://www.linkedin.com/in/omkar-satpute-221356349/)
+- **GitHub:** [omkarsatpute18](https://github.com/omkarsatpute18)
+- **Email:** [omkarsatpute2006@gmail.com](mailto:omkarsatpute2006@gmail.com)
+- **Location:** Pune, Maharashtra, India
 
 ---
 
-## ⭐ Thanks for visiting!
+**Thanks for visiting my profile! Feel free to explore my repositories.**
 
-If you find my projects interesting, feel free to explore my repositories.
-
-**Keep learning. Keep building. Keep improving. 🚀**
+*Keep learning. Keep building. Keep improving. 🚀*
