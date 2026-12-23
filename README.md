@@ -1,4 +1,3 @@
-
 # Hi, I'm Omkar Satpute 👋
 
 ### AI Engineering | Data Science | Machine Learning | Data Analytics
@@ -7,7 +6,7 @@ I'm a third-year Electronics and Telecommunication Engineering student at **Pune
 
 I enjoy working across the complete development lifecycle — from data collection, preprocessing and exploratory analysis to machine learning, LLM integration, system design, evaluation and deployment.
 
-My recent projects focus on multimodal AI, retrieval-augmented generation (RAG), AI agents, intelligent document processing and applied machine learning. I am especially interested in building systems that are reliable, explainable and useful in real-world workflows.
+My recent projects focus on applied machine learning, NLP, retrieval-augmented generation (RAG), intelligent document processing and data analytics. I am especially interested in building systems that are reliable, explainable and useful in real-world workflows.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omkar-satpute-221356349/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/omkarsatpute18)
@@ -73,89 +72,75 @@ My recent projects focus on multimodal AI, retrieval-augmented generation (RAG),
 
 ## 📌 Featured Projects
 
-### 🔍 EvidenceLens — Multimodal RAG & Evidence Intelligence
+### 📈 Stock Sentiment Analysis and Price Direction Prediction
 
-**Python | FastAPI | Multimodal RAG | Hybrid Retrieval | OCR | Docker**
+**Python | Pandas | Scikit-learn | NLP | Streamlit | Gemini API**
 
-An open-source multimodal RAG prototype that answers questions across documents, images, charts and spreadsheets using traceable evidence rather than unsupported guesses.
+An end-to-end machine learning research project exploring the relationship between historical stock prices, multilingual social media sentiment and next-session price direction.
 
-- Supports PDF, TXT, Markdown, CSV, XLSX and image inputs.
-- Combines lexical retrieval and local hashed-vector similarity with metadata filtering.
-- Uses selective agent workflows for text, table, visual and cross-source queries.
-- Provides citations, confidence indicators, contradiction warnings and verification status.
-- Supports optional Tesseract OCR, OpenAI-compatible vision analysis and deterministic fallback.
-- Includes offline automated tests and an inspectable evidence interface.
+- Built a Streamlit dashboard to explore **2,674 daily price records across six stocks**.
+- Analyzed multilingual financial discussion posts from Naver Finance and LIHKG.
+- Integrated price-based features and sentiment data for directional classification.
+- Used walk-forward validation to compare three classifiers against two baselines, preserving chronological order during evaluation.
+- Integrated Gemini to explain model results through an interactive dashboard.
 
-The hosted demo uses mock mode and in-memory storage. Developed with OmniRush.ai as the generative AI development agent for the project.
+Designed as an exploratory machine learning project, not as a trading or investment advisory system.
 
-[Source Code](https://github.com/omkarsatpute18/EvidenceLens-Multimodal-RAG) · [Live Demo](https://evidence-lens-multimodal-rag-drab.vercel.app/)
+[Source Code](https://github.com/omkarsatpute18/AI_Sentiment_Price_Prediction_Agent)
 
 ---
 
-### 📄 DocRecon AI — Multimodal Document Intelligence System
+### 📄 DocRecon AI — Invoice and Purchase Order Reconciliation
 
-**Python | OCR | OpenCV | PyMuPDF | Pydantic | Vision-Language Models**
+**Python | Tesseract OCR | OpenCV | FastAPI | SQLite**
 
-An intelligent document processing project designed to extract and reconcile information from scanned invoices and purchase orders, with a focus on extraction reliability and financial validation.
+An intelligent document processing system designed to extract information from scanned invoices and purchase orders, reconcile line items and identify discrepancies for manual review.
 
-- Generates and processes a synthetic dataset of 80 invoices and purchase orders (158 scanned pages).
-- Extracts structured document fields, line items, taxes and totals using OCR and layout processing.
-- Uses adaptive processing for rotated, blurred and low-quality scans, with a selective vision-model route.
-- Checks financial consistency and reconciles invoice information against purchase orders.
-- Flags mismatches and uncertain extractions for human review.
-- Includes automated tests for schemas, extraction, reconciliation and review workflows.
+- Developed an OCR pipeline that extracts structured document fields and line items.
+- Matches invoice line items against purchase orders and flags discrepancies in quantities, prices and taxes.
+- Links detected discrepancies to scanned page evidence for manual review.
+- Generated **80 synthetic invoices and purchase orders across three document templates**.
+- Achieved **91% field accuracy** and a **93.33% F1 score for line-item extraction** on 20 held-out synthetic documents.
+- Includes adaptive document preprocessing, financial consistency checks and automated tests.
 
-**Status:** Under active development.
+The evaluation results are based on a synthetic dataset rather than real-world enterprise documents.
 
 [Source Code](https://github.com/omkarsatpute18/docrecon-ai)
 
 ---
 
-### 🧪 AIVOA — AI-Powered Root Cause Analysis Copilot
+### 🔍 Relay — Adaptive RAG Research Assistant
 
-**Python | FastAPI | LangGraph | Groq | React | Redux Toolkit | SQLAlchemy**
+**Python | BM25 | PyMuPDF | Groq API | Retrieval-Augmented Generation**
 
-An AI product engineering challenge prototype designed to support pharmaceutical quality investigations and structured root cause analysis of manufacturing deviations.
+An evidence-grounded research assistant designed to answer questions about research papers using adaptive retrieval and validated page citations.
 
-- Extracts incident information and investigation evidence from raw text and PDF documents.
-- Uses a multi-node LangGraph workflow to populate a nine-section investigation dossier.
-- Supports 5 Whys and 6M Fishbone analysis, evidence-gap detection and root cause hypotheses.
-- Recommends corrective and preventive actions (CAPA) for human consideration.
-- Requires qualified human verification before confirming a root cause.
-- Includes an interactive copilot, persistent investigation records and a 10-part verification suite.
+- Indexed **266 passages from three research papers** for searchable evidence retrieval.
+- Implemented adaptive BM25 retrieval to select relevant supporting passages.
+- Integrated an LLM through the Groq API to generate evidence-grounded answers.
+- Validates source references and page citations and supports refusal when evidence is insufficient.
+- For 12 supported evaluation queries, adaptive retrieval selected **46 passages**, compared with 96 for the fixed top-8 retrieval baseline.
+- Achieved a **52.1% reduction in retrieved passages** on those queries.
 
-Designed around ICH Q9 and Q10 quality principles as an engineering prototype, not a certified regulatory system.
+The measured reduction concerns retrieval volume; it is not a claim of improved answer accuracy.
 
----
-
-### 🎙️ Vocalis — AI Voice Sales & Lead Qualification System
-
-**Next.js | React | TypeScript | Web Speech API | Gemini | OpenAI | Groq**
-
-A full-stack browser-based AI voice assistant designed to support sales conversations, lead qualification and structured CRM reporting.
-
-- Supports two-way voice interaction in English and Hindi using speech recognition and synthesis.
-- Grounds AI responses in configurable product playbooks and objection-handling guidance.
-- Generates structured post-call summaries covering customer needs, objections and next steps.
-- Classifies leads into six defined sales outcomes.
-- Includes consent prompts, call history, audio playback, CSV export and sales analytics.
-- Supports multiple LLM providers and a deterministic fallback engine, with a 12-point automated verification suite.
+[Source Code](https://github.com/omkarsatpute18/Relay)
 
 ---
 
-### 📈 The Data-Driven Social Engagement Initiative
+### 📊 The Data-Driven Social Engagement Initiative
 
-**Python | SQL | Scikit-learn | NLP | Statistics | MySQL | Flask | Vercel**
+**Python | Machine Learning | NLP | Statistics | MySQL | Flask | Vercel**
 
 An end-to-end data science project that analyzes social media engagement, audience responses and viral content patterns to support content strategy decisions.
 
-- Collected data for **196 unique YouTube videos** and **15,682 comments**.
-- Analyzed sentiment, relatability and problem-awareness indicators across 14,169 processed comments.
-- Applied exploratory analysis, Spearman correlation and A/B experiment design.
-- Compared logistic regression and random forest models for viral-content classification, prioritizing minority-class detection over accuracy alone.
-- Built a heuristic topic recommendation engine using historical performance, ML predictions and preliminary trend signals.
-- Designed a MySQL database and deployed an interactive Flask dashboard.
-- All **19 datasets** passed the documented final validation checks.
+- Analyzed **14,169 processed comments from 196 YouTube videos** using NLP to assess sentiment, relatability and problem awareness.
+- Trained logistic regression and random forest models to classify viral potential while avoiding target leakage.
+- Applied exploratory data analysis and Spearman correlation to explore engagement patterns.
+- Designed an A/B testing framework for evaluating content strategies.
+- Built a recommendation engine using historical performance, model predictions and preliminary trend signals.
+- Designed a MySQL database and deployed an interactive Flask dashboard on Vercel.
+- Validated all **19 datasets** through documented final validation checks.
 
 Model results are exploratory given the small viral class, and the A/B work is experiment design rather than validated experimental outcomes.
 
@@ -163,32 +148,18 @@ Model results are exploratory given the small viral class, and the A/B work is e
 
 ---
 
-### 🏛️ Sanjay Gandhi Pension Scheme Eligibility Checker
-
-**Python | Pandas | Scikit-learn | Streamlit | Machine Learning**
-
-A machine learning application that estimates pension scheme eligibility using demographic and socio-economic information.
-
-- Performed data preprocessing, missing-value handling and categorical encoding.
-- Applied feature engineering and compared classification models.
-- Built an interactive interface for real-time eligibility estimates.
-- Designed as a decision-support tool rather than an official eligibility determination.
-
-[Live Application](https://sanjay-gandhi-pension-eligibility-c.vercel.app/)
-
----
-
 ### 🌾 ShetiMitra — AgriTech Market-Linkage Platform
 
 **AgriTech | Web Applications | Data-Driven Solutions**
 
-A digital platform designed to improve agricultural market access and connect farmers directly with potential buyers.
+A collaboratively developed marketplace prototype designed to improve agricultural market access and connect farmers directly with potential buyers.
 
-- Helps farmers discover market prices and list agricultural produce.
-- Supports buyer discovery and improved price transparency.
-- Aims to reduce dependency on intermediaries and support informed agricultural decisions.
+- Enables farmers to list agricultural produce and connect with buyers.
+- Provides access to crop prices and buyer requirements.
+- Helps farmers assess demand for their harvest and compare offers with prevailing market prices.
+- Aims to improve price transparency and support informed agricultural decisions.
 
-[Live Application](https://shetimitra-sfqc.vercel.app/)
+[Source Code](https://github.com/omkarsatpute18/Shetimitra) · [Live Prototype](https://shetimitra-sfqc.vercel.app/)
 
 ---
 
